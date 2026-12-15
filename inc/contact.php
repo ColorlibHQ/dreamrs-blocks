@@ -107,7 +107,14 @@ function dreamrs_contact_field( $name, $field ) {
 	}
 	$out .= '</label>';
 
-	if ( 'textarea' === $field['type'] ) {
+	if ( 'select' === $field['type'] ) {
+		$out .= '<select' . dreamrs_attributes( $attributes ) . '>';
+		$out .= '<option value="">' . esc_html__( 'General enquiry', 'dreamrs' ) . '</option>';
+		foreach ( $field['options'] as $option ) {
+			$out .= '<option value="' . esc_attr( $option ) . '">' . esc_html( $option ) . '</option>';
+		}
+		$out .= '</select>';
+	} elseif ( 'textarea' === $field['type'] ) {
 		$attributes['rows'] = 7;
 		$out               .= '<textarea' . dreamrs_attributes( $attributes ) . '></textarea>';
 	} else {
@@ -293,7 +300,12 @@ function dreamrs_handle_contact() {
 		$raw = isset( $_POST[ $name ] ) ? wp_unslash( $_POST[ $name ] ) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- sanitised by type below.
 		$raw = is_string( $raw ) ? $raw : '';
 
-		if ( 'textarea' === $field['type'] ) {
+		if ( 'select' === $field['type'] ) {
+			$value = sanitize_text_field( $raw );
+			if ( '' !== $value && ! in_array( $value, $field['options'], true ) ) {
+				dreamrs_form_redirect( $redirect, 'dreamrs-contact', 'invalid', 'dreamrs-contact' );
+			}
+		} elseif ( 'textarea' === $field['type'] ) {
 			$value = sanitize_textarea_field( $raw );
 		} elseif ( 'email' === $field['type'] ) {
 			$value = sanitize_email( $raw );

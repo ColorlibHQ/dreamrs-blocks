@@ -2,9 +2,9 @@
 
 Contributors: colorlib
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.1.0
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: portfolio, blog, full-site-editing, block-patterns, block-styles, template-editing, wide-blocks, accessibility-ready, translation-ready, custom-colors, custom-menu, custom-logo, featured-images, threaded-comments, one-column, two-columns, right-sidebar, sticky-post, theme-options
@@ -160,7 +160,30 @@ apartment-crooked.webp - by Sarah Trummer
 skyline.webp - by Philippe Bontemps
   License: Unsplash License. Source: https://unsplash.com/photos/1Dt1fdWfpJs
 
+== Guided starter sites ==
+
+Choose Appearance > Starter Sites to preview 6 designs. Pick a four-page site
+or one scrolling page. Edit your title, logo, main action, cards, palette and
+type before applying. A link to an external service is optional.
+
+Architecture studio, Interior designer, Property developer, Luxury residences, Landscape architecture, Home renovation.
+
+Visitors can enlarge images on the project page using the WordPress lightbox. The contact form follows your project headings.
+
+Apply publishes new pages and changes the homepage, navigation, global styles
+and template parts. Keep existing pages or use Undo before editing the new
+content. Edit pages in Pages and template parts in Appearance > Editor.
+Replace sample copy, imagery, dates and prices before launch. Setup is
+optional. Updating the theme does not apply a starter.
+
+Additional image credits
+property-flat.webp property-terrace.webp property-mill.webp niche-home-services.webp — Colorlib, Unapp theme, GPL v2 or later. Fictional demonstration scenes created with OpenAI image generation.
+photo-fireplace-loft.jpg photo-modern-apartment-living.jpg photo-garden-apartment.jpg photo-modern-apartment-building.jpg photo-mediterranean-villa.jpg photo-sunset-penthouse.jpg — Colorlib South Listings demo photographs, Unsplash License, https://unsplash.com/license.
+
 == Changelog ==
+
+= 1.1.0 =
+* Add 6 optional native block starters with personalized previews, full and one-page layouts and guarded Undo. Tested on WordPress 7.2.
 
 
 = 1.0.1 =

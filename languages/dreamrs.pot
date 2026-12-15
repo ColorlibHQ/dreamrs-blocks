@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Dreamrs 1.0.1\n"
+"Project-Id-Version: Dreamrs 1.1.0\n"
 "Report-Msgid-Bugs-To: https://colorlib.com/\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Colorlib\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-25T06:53:14+00:00\n"
+"POT-Creation-Date: 2026-12-15T12:10:36+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: dreamrs\n"
@@ -121,43 +121,48 @@ msgstr ""
 msgid "Subject"
 msgstr ""
 
-#: inc/contact.php:218
+#: inc/contact.php:112
+msgid "General enquiry"
+msgstr ""
+
+#: inc/contact.php:225
 msgid "Send message"
 msgstr ""
 
-#: inc/contact.php:231
+#: inc/contact.php:238
 msgid "Thank you — your message is with us. We will reply by email within a working day."
 msgstr ""
 
-#: inc/contact.php:232
+#: inc/contact.php:239
 msgid "Please check the form: every field marked * needs an answer."
 msgstr ""
 
-#: inc/contact.php:233
+#: inc/contact.php:240
 #: inc/newsletter.php:63
 msgid "That email address does not look right."
 msgstr ""
 
-#: inc/contact.php:234
+#: inc/contact.php:241
 msgid "Sorry, the message could not be sent. Please email or call us instead."
 msgstr ""
 
-#: inc/contact.php:235
+#: inc/contact.php:242
 msgid "That form had been open a while and expired. Please send it again."
 msgstr ""
 
-#: inc/contact.php:244
+#: inc/contact.php:251
 #: inc/newsletter.php:77
 msgid "Leave this field empty"
 msgstr ""
 
 #. translators: %s: site name.
-#: inc/contact.php:359
+#: inc/contact.php:371
 #, php-format
 msgid "[%s] Website message"
 msgstr ""
 
 #: inc/front-page-setup.php:33
+#: inc/starter-screen.php:215
 msgid "Home"
 msgstr ""
 
@@ -170,6 +175,7 @@ msgid "Services"
 msgstr ""
 
 #: inc/front-page-setup.php:48
+#: inc/starter-content.php:162
 msgid "Projects"
 msgstr ""
 
@@ -182,6 +188,7 @@ msgid "Blog"
 msgstr ""
 
 #: inc/front-page-setup.php:63
+#: inc/starter-content.php:164
 msgid "Contact"
 msgstr ""
 
@@ -224,6 +231,661 @@ msgstr ""
 
 #: inc/scheme.php:97
 msgid "Switch to light mode"
+msgstr ""
+
+#: inc/starter-content.php:9
+msgid "Architecture studio"
+msgstr ""
+
+#: inc/starter-content.php:10
+msgid "Buildings shaped by daylight"
+msgstr ""
+
+#: inc/starter-content.php:11
+msgid "Our studio designs compact homes and public spaces around courtyards, roof lights and the way the sun moves across a room."
+msgstr ""
+
+#: inc/starter-content.php:12
+msgid "Discuss a site"
+msgstr ""
+
+#: inc/starter-content.php:13
+msgid "The courtyard study"
+msgstr ""
+
+#: inc/starter-content.php:14
+msgid "For a narrow city plot we drew three ways to bring daylight past the neighboring wall. A small open court gave both the kitchen and stair a view of the sky."
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "Civic court"
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "A curved entrance frames a sheltered square for a public archive."
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "Garden pavilion"
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "A low roof extends the living room into the shade of the terrace."
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "North stair"
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "A roof light carries soft light down through three floors."
+msgstr ""
+
+#: inc/starter-content.php:24
+msgid "Circular courtyard framing the sky and a curved facade"
+msgstr ""
+
+#: inc/starter-content.php:25
+msgid "A view up through the peak of a steel structure"
+msgstr ""
+
+#: inc/starter-content.php:26
+#: inc/starter-content.php:99
+msgid "A pool and terrace surrounded by low buildings"
+msgstr ""
+
+#: inc/starter-content.php:27
+#: inc/starter-content.php:53
+#: inc/starter-content.php:150
+msgid "A wooden open stair with a dark metal railing"
+msgstr ""
+
+#: inc/starter-content.php:28
+#: inc/starter-content.php:77
+msgid "Rows of blue glass panels on a building facade"
+msgstr ""
+
+#: inc/starter-content.php:29
+#: inc/starter-content.php:79
+msgid "Office buildings in the city center"
+msgstr ""
+
+#: inc/starter-content.php:34
+msgid "Interior designer"
+msgstr ""
+
+#: inc/starter-content.php:35
+msgid "Rooms to settle into"
+msgstr ""
+
+#: inc/starter-content.php:36
+msgid "From the first fabric sample to the last shelf, we design lived-in rooms around what you already own."
+msgstr ""
+
+#: inc/starter-content.php:37
+msgid "Book a design call"
+msgstr ""
+
+#: inc/starter-content.php:38
+msgid "Fitting a table for eight"
+msgstr ""
+
+#: inc/starter-content.php:39
+msgid "An oak table inherited from a grandparent set the brief for this apartment. We moved the pendant, opened a route to the balcony and chose a bench that tucks away."
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "West End flat"
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "Warm timber and linen soften the tall windows of a city apartment."
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "Reading room"
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "A pair of low chairs turns the quiet corner into a place to read."
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "Garden kitchen"
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "An open table connects the planting outside with everyday meals."
+msgstr ""
+
+#: inc/starter-content.php:49
+#: inc/starter-content.php:104
+#: inc/starter-content.php:152
+msgid "A bright living room with tall windows and a light sofa"
+msgstr ""
+
+#: inc/starter-content.php:50
+#: inc/starter-content.php:154
+msgid "High windows and a fireplace in an open loft"
+msgstr ""
+
+#: inc/starter-content.php:51
+#: inc/starter-content.php:101
+msgid "Bright apartment living room with black armchairs"
+msgstr ""
+
+#: inc/starter-content.php:52
+#: inc/starter-content.php:103
+#: inc/starter-content.php:127
+msgid "An apartment with a garden outlook"
+msgstr ""
+
+#: inc/starter-content.php:54
+#: inc/starter-content.php:129
+#: inc/starter-content.php:151
+msgid "Stone terrace houses with plants by the front doors"
+msgstr ""
+
+#: inc/starter-content.php:59
+msgid "Property developer"
+msgstr ""
+
+#: inc/starter-content.php:60
+msgid "A new quarter by the river"
+msgstr ""
+
+#: inc/starter-content.php:61
+msgid "Explore homes, workspaces and public gardens within a short walk of the station. Meet the development team and follow the build in phases."
+msgstr ""
+
+#: inc/starter-content.php:62
+msgid "Request the project pack"
+msgstr ""
+
+#: inc/starter-content.php:63
+msgid "From site survey to first keys"
+msgstr ""
+
+#: inc/starter-content.php:64
+msgid "The first phase brings the central walk and two residential buildings into use. Street-level workspaces and the courtyard follow once the connecting path opens."
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "Market walk"
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "Ground-floor spaces with independent entrances on the pedestrian route."
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "Orchard court"
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "One and two bedroom apartments around a shared garden."
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "Station house"
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "A glazed corner building with flexible office floors and cycle storage."
+msgstr ""
+
+#: inc/starter-content.php:74
+#: inc/starter-content.php:125
+msgid "Aerial view of a landscaped residential complex"
+msgstr ""
+
+#: inc/starter-content.php:75
+#: inc/starter-content.php:124
+msgid "Trees lining a narrow street between tall buildings"
+msgstr ""
+
+#: inc/starter-content.php:76
+msgid "The exterior of a modern apartment building"
+msgstr ""
+
+#: inc/starter-content.php:78
+#: inc/starter-content.php:128
+msgid "Trees and walkways between residential towers"
+msgstr ""
+
+#: inc/starter-content.php:84
+msgid "Luxury residences"
+msgstr ""
+
+#: inc/starter-content.php:85
+msgid "A private garden above the bay"
+msgstr ""
+
+#: inc/starter-content.php:86
+msgid "Tour a small collection of homes with generous terraces, quiet interiors and uninterrupted views from the living spaces."
+msgstr ""
+
+#: inc/starter-content.php:87
+msgid "Arrange a private tour"
+msgstr ""
+
+#: inc/starter-content.php:88
+msgid "Walk the show home"
+msgstr ""
+
+#: inc/starter-content.php:89
+msgid "Start at the garden gate, follow the kitchen through to the courtyard and finish on the roof terrace. Ask for the dimensioned drawing and availability for your preferred home."
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "Courtyard villa"
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "Three bedrooms around a sheltered pool and a covered dining terrace."
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "Garden suite"
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "Two bedrooms on one level with a private entrance and planted patio."
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "Roof residence"
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "An open living floor with evening views and a separate study."
+msgstr ""
+
+#: inc/starter-content.php:100
+msgid "A Mediterranean villa beside a pool at night"
+msgstr ""
+
+#: inc/starter-content.php:102
+msgid "Penthouse windows in the evening light"
+msgstr ""
+
+#: inc/starter-content.php:109
+msgid "Landscape architecture"
+msgstr ""
+
+#: inc/starter-content.php:110
+msgid "Shade for the streets we share"
+msgstr ""
+
+#: inc/starter-content.php:111
+msgid "We design planting, paths and gathering spaces for city blocks, schools and residential courtyards."
+msgstr ""
+
+#: inc/starter-content.php:112
+msgid "Invite a site visit"
+msgstr ""
+
+#: inc/starter-content.php:113
+msgid "A cooler route to school"
+msgstr ""
+
+#: inc/starter-content.php:114
+msgid "We walked the route with families at pickup time. Their stopping places shaped the position of tree pits, benches and a small garden beside the crossing."
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "Canopy walk"
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "A sequence of shade trees along a busy route between two city blocks."
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "Mill garden"
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "Climbing plants and a permeable path for a converted workshop."
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "Courtyard planting"
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "Layered planting gives ground-floor residents a screen without a high fence."
+msgstr ""
+
+#: inc/starter-content.php:126
+#: inc/starter-content.php:153
+msgid "A converted stone building with climbing plants"
+msgstr ""
+
+#: inc/starter-content.php:134
+msgid "Home renovation"
+msgstr ""
+
+#: inc/starter-content.php:135
+msgid "Keep the character. Fix the layout."
+msgstr ""
+
+#: inc/starter-content.php:136
+msgid "We renovate older homes one room at a time. See how a blocked doorway, a steep stair or a dark kitchen can change without losing the original details."
+msgstr ""
+
+#: inc/starter-content.php:137
+msgid "Talk through a renovation"
+msgstr ""
+
+#: inc/starter-content.php:138
+msgid "Opening the ground floor"
+msgstr ""
+
+#: inc/starter-content.php:139
+msgid "Our survey found a closed passage beside the old stair. Reopening it linked the front room and kitchen while keeping the original cornice and timber doors."
+msgstr ""
+
+#: inc/starter-content.php:144
+msgid "Stair renewal"
+msgstr ""
+
+#: inc/starter-content.php:144
+msgid "Replace worn treads and open the landing to daylight."
+msgstr ""
+
+#: inc/starter-content.php:145
+msgid "Period frontage"
+msgstr ""
+
+#: inc/starter-content.php:145
+msgid "Repair stone surrounds and match the original window proportions."
+msgstr ""
+
+#: inc/starter-content.php:146
+msgid "Living spaces"
+msgstr ""
+
+#: inc/starter-content.php:146
+msgid "Refit storage and lighting around the furniture you plan to keep."
+msgstr ""
+
+#: inc/starter-content.php:149
+msgid "A drill and hand tools on a floor during renovation"
+msgstr ""
+
+#: inc/starter-content.php:163
+msgid "Studio notes"
+msgstr ""
+
+#: inc/starter-content.php:165
+msgid "Project"
+msgstr ""
+
+#: inc/starter-content.php:166
+msgid "Tell us which project caught your eye, where your site is and when you hope to start. We’ll arrange a conversation about the brief."
+msgstr ""
+
+#: inc/starter-core.php:25
+#: inc/starter-core.php:26
+#: inc/starter-screen.php:22
+#: inc/starter-screen.php:116
+msgid "Starter Sites"
+msgstr ""
+
+#: inc/starter-core.php:233
+msgctxt "Title of the posts page created on activation"
+msgid "Blog"
+msgstr ""
+
+#: inc/starter-core.php:261
+#: inc/starter-core.php:272
+#: inc/starter-core.php:301
+msgid "The starter styles could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:441
+msgid "A template part could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:473
+msgid "A required starter section is missing or contains a circular reference."
+msgstr ""
+
+#: inc/starter-core.php:477
+msgid "A required starter section is empty."
+msgstr ""
+
+#: inc/starter-core.php:499
+msgid "A required starter plugin is not active."
+msgstr ""
+
+#: inc/starter-core.php:503
+msgid "The starter page template is unavailable."
+msgstr ""
+
+#: inc/starter-core.php:510
+msgid "A starter page has no sections."
+msgstr ""
+
+#: inc/starter-core.php:520
+msgid "A starter page could not be prepared."
+msgstr ""
+
+#: inc/starter-core.php:531
+msgid "The starter style could not be loaded."
+msgstr ""
+
+#: inc/starter-core.php:551
+#: inc/starter-core.php:582
+msgid "This setup was undone. Choose a starter again to create a new site."
+msgstr ""
+
+#: inc/starter-core.php:586
+msgid "That starter site does not exist."
+msgstr ""
+
+#: inc/starter-core.php:638
+msgid "Setup stopped before it finished. Please try again."
+msgstr ""
+
+#: inc/starter-core.php:653
+#: inc/starter-core.php:831
+#: inc/starter-core.php:839
+msgid "Some setup changes could not be restored."
+msgstr ""
+
+#: inc/starter-core.php:677
+msgid "Another starter is being built. Wait for it to finish before trying again."
+msgstr ""
+
+#: inc/starter-core.php:723
+msgid "The setup recovery copy could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:780
+msgid "There is no starter setup to undo."
+msgstr ""
+
+#: inc/starter-core.php:785
+#: inc/starter-core.php:800
+msgid "Pages or design settings have changed since setup. Undo is unavailable to protect your edits. Use page and style revisions to restore individual changes."
+msgstr ""
+
+#: inc/starter-core.php:821
+msgid "This setup is no longer the latest one. Refresh the starter screen."
+msgstr ""
+
+#: inc/starter-screen.php:34
+msgid "Explore starter sites and preview your design"
+msgstr ""
+
+#: inc/starter-screen.php:40
+msgid "You cannot change this site’s design."
+msgstr ""
+
+#: inc/starter-screen.php:60
+msgid "Choose a permitted logo."
+msgstr ""
+
+#: inc/starter-screen.php:68
+msgid "Confirm the design change before applying."
+msgstr ""
+
+#: inc/starter-screen.php:72
+msgid "Reload the starter and try again."
+msgstr ""
+
+#: inc/starter-screen.php:76
+msgid "Choose a starter to continue."
+msgstr ""
+
+#: inc/starter-screen.php:118
+msgid "Your previous design and homepage have been restored."
+msgstr ""
+
+#: inc/starter-screen.php:128
+msgid "Finish your website"
+msgstr ""
+
+#: inc/starter-screen.php:129
+msgid "Edit your copy and replace photos in each page. Review the navigation and test the main action before sharing."
+msgstr ""
+
+#: inc/starter-screen.php:135
+msgid "Edit design"
+msgstr ""
+
+#: inc/starter-screen.php:136
+msgid "View website"
+msgstr ""
+
+#: inc/starter-screen.php:147
+msgid "Undo restores your previous design and homepage. New pages and samples move to Trash or drafts."
+msgstr ""
+
+#: inc/starter-screen.php:148
+msgid "Undo last setup"
+msgstr ""
+
+#: inc/starter-screen.php:156
+msgid "Choose a starting point. Customize the text, photos and design in WordPress."
+msgstr ""
+
+#: inc/starter-screen.php:163
+msgid "Personalize and preview"
+msgstr ""
+
+#: inc/starter-screen.php:177
+msgid "All starter sites"
+msgstr ""
+
+#: inc/starter-screen.php:185
+msgid "Layout"
+msgstr ""
+
+#: inc/starter-screen.php:187
+msgid "Full website"
+msgstr ""
+
+#: inc/starter-screen.php:188
+msgid "One page"
+msgstr ""
+
+#: inc/starter-screen.php:191
+msgid "Site title"
+msgstr ""
+
+#: inc/starter-screen.php:193
+msgid "Choose logo"
+msgstr ""
+
+#: inc/starter-screen.php:194
+msgid "Headline"
+msgstr ""
+
+#: inc/starter-screen.php:195
+msgid "Introduction"
+msgstr ""
+
+#: inc/starter-screen.php:199
+msgid "Details"
+msgstr ""
+
+#: inc/starter-screen.php:202
+msgid "Design and main action"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Palette"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Typography"
+msgstr ""
+
+#: inc/starter-screen.php:210
+msgid "Button label"
+msgstr ""
+
+#: inc/starter-screen.php:211
+msgid "External action URL (optional)"
+msgstr ""
+
+#: inc/starter-screen.php:214
+msgid "Preview page"
+msgstr ""
+
+#: inc/starter-screen.php:220
+msgid "Refresh preview"
+msgstr ""
+
+#: inc/starter-screen.php:221
+msgid "Publish new pages and apply the site title, logo, front page, navigation, header, footer and global styles. Existing pages stay available. Only the latest setup can be undone."
+msgstr ""
+
+#: inc/starter-screen.php:222
+msgid "Apply starter"
+msgstr ""
+
+#: inc/starter-screen.php:224
+msgid "Starter preview"
+msgstr ""
+
+#: inc/starter-setup.php:19
+msgid "Preview only. Links and forms are disabled. Nothing has been saved."
+msgstr ""
+
+#: inc/starter-setup.php:53
+msgid "This starter has no supporting sections."
+msgstr ""
+
+#: inc/starter-setup.php:61
+msgid "Enter a complete web address or leave the action URL empty."
+msgstr ""
+
+#: inc/starter-setup.php:106
+msgid "Choose an image you can edit in the Media Library."
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Header"
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Footer"
+msgstr ""
+
+#: inc/starter-setup.php:195
+msgid "Could not save your starter settings."
+msgstr ""
+
+#: inc/starter-setup.php:236
+msgid "Project that interests you"
+msgstr ""
+
+#: inc/starter-setup.php:250
+msgid "Project details"
 msgstr ""
 
 #. translators: 1: the update host, 2: the list of values sent, 3: filter name.
